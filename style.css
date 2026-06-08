@@ -1,0 +1,32 @@
+/* تغيير لون الروابط إلى اللون الأبيض */
+.nav-link {
+    color: white !important;  /* استخدام !important لتجاوز الألوان الافتراضية في Bootstrap */
+}
+
+/* تغيير اللون عند التمرير بالماوس */
+.nav-link:hover {
+    color: #f1f1f1 !important;  /* يمكنك تغيير هذا اللون إذا أردت */
+}
+
+/* تخصيص خلفية شريط التنقل */
+.navbar {
+    background-color: #ca7fe0 !important;  /* تغيير الخلفية إلى لون داكن */
+}
+
+/* تخصيص الارتفاع والمسافة في شريط التنقل */
+.navbar-nav .nav-item {
+    padding: 0 10px;  /* تعديل المسافات بين العناصر */
+}
+
+/* تخصيص شريط التمرير */
+.navbar-nav .nav-link {
+    font-size: 18px;
+}
+footer {
+    text-align: center;
+
+    background-color:#ca7fe0 ;
+    color: white;
+    margin-top: 50px;
+    
+}

@@ -7,12 +7,8 @@
     
     .welcome-section {
         text-align: center;
-        padding: 30px 20px;
-        background: linear-gradient(135deg,rgb(184, 48, 175),rgb(95, 33, 154)); /* تدرج بنفسجي فاتح */
-        color: white;
-        border-radius: 10px;
-        margin-bottom: 30px;
-        font-family: 'Segoe Script', cursive; /* خط مائل يشبه خط الرقعة */
+       
+
         font-size: 22px;
         font-weight: bold;
     }

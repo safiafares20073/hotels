@@ -28,7 +28,7 @@ require_once('config.php');
         </div>
     </div>
 
-    <h2 class="text-center" style="color: hsl(309, 71%, 37%); font-family: 'Georgia', serif;">🏨 Available Hotels</h2>
+    <h2 class="text-center" style="color: hsl(309, 71%, 37%); font-family: 'Georgia', serif;">Available Hotels</h2>
     <p class="text-center text-muted" style="font-family: 'Arial', sans-serif;">Choose from a variety of hotels that suit your needs and budget.</p>
     
     <div class="row">

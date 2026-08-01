@@ -7,7 +7,7 @@ require_once('config.php');
 <link rel="stylesheet" href="indexcss.css">
 
 <div class="container">
-    <div class="welcome-section text-center">
+    <div class="welcome text-center">
         <h1>Welcome to Our Hotel Booking Website!</h1>
         <p>Discover the best hotel deals and book with ease. Enjoy a comfortable stay at the best prices!</p>
     </div>

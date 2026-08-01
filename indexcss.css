@@ -7,11 +7,35 @@
     
     .welcome-section {
         text-align: center;
-       
-
-        font-size: 22px;
+        padding: 10px 10px;
+        background:white; /* تدرج بنفسجي فاتح */
+        color: white;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        font-family: 'Segoe Script', cursive; /* خط مائل يشبه خط الرقعة */
+        font-size: 18px;
         font-weight: bold;
     }
+
+    .welcome {
+    margin-top: 60px;   /* يبعدها عن الـ Navbar */
+    margin-bottom: 40px;
+    padding: 0 20px;
+}
+
+.welcome h1 {
+    font-size: 2rem;    /* حجم متوسط */
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 1rem;    /* حجم مناسب */
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
     .hotel-card {
         background: #f3e5f5;
         border: 1px solid #d1c4e9;
